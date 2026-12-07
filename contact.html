@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Harshini Enikepalli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a href="index.html" class="brand">Harshini<span>.</span></a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="work.html">Work</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-pad">
+        <div class="contact-layout">
+            <div class="contact-info">
+                <span class="label">CONNECT</span>
+                <h1>Get in Touch</h1>
+                <p>Have a question, project idea, or feedback on my work? Send a note using the form.</p>
+                <div class="note-box">
+                    <p><strong>Name:</strong> Harshini Enikepalli</p>
+                    <p><strong>Availability:</strong> Open to learning collaborations</p>
+                </div>
+            </div>
+
+            <form class="message-form" action="#" method="post">
+                <label for="sender-name">Name</label>
+                <input type="text" id="sender-name" name="sender-name" placeholder="Your full name" required>
+
+                <label for="sender-email">Email Address</label>
+                <input type="email" id="sender-email" name="sender-email" placeholder="you@example.com" required>
+
+                <label for="topic">Subject</label>
+                <input type="text" id="topic" name="topic" placeholder="Project or inquiry topic" required>
+
+                <label for="msg-body">Message</label>
+                <textarea id="msg-body" name="msg-body" rows="4" placeholder="Write your message..." required></textarea>
+
+                <button type="submit" class="btn-primary">Send Note</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Harshini Enikepalli &bull; Personal Portfolio Website</p>
+    </footer>
+
+</body>
+</html>
